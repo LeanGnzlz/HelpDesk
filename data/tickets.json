@@ -1,0 +1,312 @@
+[
+    {
+        "id": 1,
+        "titulo": "Equipo no enciende",
+        "descripcion": "El equipo presenta una falla durante su funcionamiento.",
+        "solicitante": "Juan Perez",
+        "area": "Hardware",
+        "prioridad": "Baja",
+        "estado": "Abierto",
+        "fecha": "2026-11-29"
+    },
+    {
+        "id": 2,
+        "titulo": "Error al iniciar Windows",
+        "descripcion": "El usuario informa un error al utilizar el sistema.",
+        "solicitante": "Maria Lopez",
+        "area": "Software",
+        "prioridad": "Media",
+        "estado": "En proceso",
+        "fecha": "2026-11-29"
+    },
+    {
+        "id": 3,
+        "titulo": "Problema de conexion",
+        "descripcion": "Se solicita revisar el problema y encontrar una solucion.",
+        "solicitante": "Carlos Gomez",
+        "area": "Redes",
+        "prioridad": "Alta",
+        "estado": "Cerrado",
+        "fecha": "2026-11-29"
+    },
+    {
+        "id": 4,
+        "titulo": "Restablecer contraseña",
+        "descripcion": "El equipo presenta una falla durante su funcionamiento.",
+        "solicitante": "Ana Rodriguez",
+        "area": "Seguridad",
+        "prioridad": "Critica",
+        "estado": "Abierto",
+        "fecha": "2026-11-29"
+    },
+    {
+        "id": 5,
+        "titulo": "Impresora sin respuesta",
+        "descripcion": "El usuario informa un error al utilizar el sistema.",
+        "solicitante": "Pedro Fernandez",
+        "area": "Hardware",
+        "prioridad": "Baja",
+        "estado": "En proceso",
+        "fecha": "2026-11-29"
+    },
+    {
+        "id": 6,
+        "titulo": "Aplicacion bloqueada",
+        "descripcion": "Se solicita revisar el problema y encontrar una solucion.",
+        "solicitante": "Lucia Torres",
+        "area": "Software",
+        "prioridad": "Media",
+        "estado": "Cerrado",
+        "fecha": "2026-11-29"
+    },
+    {
+        "id": 7,
+        "titulo": "Internet lento",
+        "descripcion": "El equipo presenta una falla durante su funcionamiento.",
+        "solicitante": "Juan Perez",
+        "area": "Redes",
+        "prioridad": "Alta",
+        "estado": "Abierto",
+        "fecha": "2026-11-29"
+    },
+    {
+        "id": 8,
+        "titulo": "Acceso denegado",
+        "descripcion": "El usuario informa un error al utilizar el sistema.",
+        "solicitante": "Maria Lopez",
+        "area": "Seguridad",
+        "prioridad": "Critica",
+        "estado": "En proceso",
+        "fecha": "2026-11-29"
+    },
+    {
+        "id": 9,
+        "titulo": "Pantalla azul",
+        "descripcion": "Se solicita revisar el problema y encontrar una solucion.",
+        "solicitante": "Carlos Gomez",
+        "area": "Hardware",
+        "prioridad": "Baja",
+        "estado": "Cerrado",
+        "fecha": "2026-11-29"
+    },
+    {
+        "id": 10,
+        "titulo": "Error de instalacion",
+        "descripcion": "El equipo presenta una falla durante su funcionamiento.",
+        "solicitante": "Ana Rodriguez",
+        "area": "Software",
+        "prioridad": "Media",
+        "estado": "Abierto",
+        "fecha": "2026-11-29"
+    },
+    {
+        "id": 11,
+        "titulo": "Equipo no enciende",
+        "descripcion": "El usuario informa un error al utilizar el sistema.",
+        "solicitante": "Pedro Fernandez",
+        "area": "Redes",
+        "prioridad": "Alta",
+        "estado": "En proceso",
+        "fecha": "2026-11-29"
+    },
+    {
+        "id": 12,
+        "titulo": "Error al iniciar Windows",
+        "descripcion": "Se solicita revisar el problema y encontrar una solucion.",
+        "solicitante": "Lucia Torres",
+        "area": "Seguridad",
+        "prioridad": "Critica",
+        "estado": "Cerrado",
+        "fecha": "2026-11-29"
+    },
+    {
+        "id": 13,
+        "titulo": "Problema de conexion",
+        "descripcion": "El equipo presenta una falla durante su funcionamiento.",
+        "solicitante": "Juan Perez",
+        "area": "Hardware",
+        "prioridad": "Baja",
+        "estado": "Abierto",
+        "fecha": "2026-11-29"
+    },
+    {
+        "id": 14,
+        "titulo": "Restablecer contraseña",
+        "descripcion": "El usuario informa un error al utilizar el sistema.",
+        "solicitante": "Maria Lopez",
+        "area": "Software",
+        "prioridad": "Media",
+        "estado": "En proceso",
+        "fecha": "2026-11-29"
+    },
+    {
+        "id": 15,
+        "titulo": "Impresora sin respuesta",
+        "descripcion": "Se solicita revisar el problema y encontrar una solucion.",
+        "solicitante": "Carlos Gomez",
+        "area": "Redes",
+        "prioridad": "Alta",
+        "estado": "Cerrado",
+        "fecha": "2026-11-29"
+    },
+    {
+        "id": 16,
+        "titulo": "Aplicacion bloqueada",
+        "descripcion": "El equipo presenta una falla durante su funcionamiento.",
+        "solicitante": "Ana Rodriguez",
+        "area": "Seguridad",
+        "prioridad": "Critica",
+        "estado": "Abierto",
+        "fecha": "2026-11-29"
+    },
+    {
+        "id": 17,
+        "titulo": "Internet lento",
+        "descripcion": "El usuario informa un error al utilizar el sistema.",
+        "solicitante": "Pedro Fernandez",
+        "area": "Hardware",
+        "prioridad": "Baja",
+        "estado": "En proceso",
+        "fecha": "2026-11-29"
+    },
+    {
+        "id": 18,
+        "titulo": "Acceso denegado",
+        "descripcion": "Se solicita revisar el problema y encontrar una solucion.",
+        "solicitante": "Lucia Torres",
+        "area": "Software",
+        "prioridad": "Media",
+        "estado": "Cerrado",
+        "fecha": "2026-11-29"
+    },
+    {
+        "id": 19,
+        "titulo": "Pantalla azul",
+        "descripcion": "El equipo presenta una falla durante su funcionamiento.",
+        "solicitante": "Juan Perez",
+        "area": "Redes",
+        "prioridad": "Alta",
+        "estado": "Abierto",
+        "fecha": "2026-11-29"
+    },
+    {
+        "id": 20,
+        "titulo": "Error de instalacion",
+        "descripcion": "El usuario informa un error al utilizar el sistema.",
+        "solicitante": "Maria Lopez",
+        "area": "Seguridad",
+        "prioridad": "Critica",
+        "estado": "En proceso",
+        "fecha": "2026-11-29"
+    },
+    {
+        "id": 21,
+        "titulo": "Equipo no enciende",
+        "descripcion": "Se solicita revisar el problema y encontrar una solucion.",
+        "solicitante": "Carlos Gomez",
+        "area": "Hardware",
+        "prioridad": "Baja",
+        "estado": "Cerrado",
+        "fecha": "2026-11-29"
+    },
+    {
+        "id": 22,
+        "titulo": "Error al iniciar Windows",
+        "descripcion": "El equipo presenta una falla durante su funcionamiento.",
+        "solicitante": "Ana Rodriguez",
+        "area": "Software",
+        "prioridad": "Media",
+        "estado": "Abierto",
+        "fecha": "2026-11-29"
+    },
+    {
+        "id": 23,
+        "titulo": "Problema de conexion",
+        "descripcion": "El usuario informa un error al utilizar el sistema.",
+        "solicitante": "Pedro Fernandez",
+        "area": "Redes",
+        "prioridad": "Alta",
+        "estado": "En proceso",
+        "fecha": "2026-11-29"
+    },
+    {
+        "id": 24,
+        "titulo": "Restablecer contraseña",
+        "descripcion": "Se solicita revisar el problema y encontrar una solucion.",
+        "solicitante": "Lucia Torres",
+        "area": "Seguridad",
+        "prioridad": "Critica",
+        "estado": "Cerrado",
+        "fecha": "2026-11-29"
+    },
+    {
+        "id": 25,
+        "titulo": "Impresora sin respuesta",
+        "descripcion": "El equipo presenta una falla durante su funcionamiento.",
+        "solicitante": "Juan Perez",
+        "area": "Hardware",
+        "prioridad": "Baja",
+        "estado": "Abierto",
+        "fecha": "2026-11-29"
+    },
+    {
+        "id": 26,
+        "titulo": "Aplicacion bloqueada",
+        "descripcion": "El usuario informa un error al utilizar el sistema.",
+        "solicitante": "Maria Lopez",
+        "area": "Software",
+        "prioridad": "Media",
+        "estado": "En proceso",
+        "fecha": "2026-11-29"
+    },
+    {
+        "id": 27,
+        "titulo": "Internet lento",
+        "descripcion": "Se solicita revisar el problema y encontrar una solucion.",
+        "solicitante": "Carlos Gomez",
+        "area": "Redes",
+        "prioridad": "Alta",
+        "estado": "Cerrado",
+        "fecha": "2026-11-29"
+    },
+    {
+        "id": 28,
+        "titulo": "Acceso denegado",
+        "descripcion": "El equipo presenta una falla durante su funcionamiento.",
+        "solicitante": "Ana Rodriguez",
+        "area": "Seguridad",
+        "prioridad": "Critica",
+        "estado": "Abierto",
+        "fecha": "2026-11-29"
+    },
+    {
+        "id": 29,
+        "titulo": "Pantalla azul",
+        "descripcion": "El usuario informa un error al utilizar el sistema.",
+        "solicitante": "Pedro Fernandez",
+        "area": "Hardware",
+        "prioridad": "Baja",
+        "estado": "En proceso",
+        "fecha": "2026-11-29"
+    },
+    {
+        "id": 30,
+        "titulo": "Error de instalacion",
+        "descripcion": "Se solicita revisar el problema y encontrar una solucion.",
+        "solicitante": "Lucia Torres",
+        "area": "Software",
+        "prioridad": "Media",
+        "estado": "Cerrado",
+        "fecha": "2026-11-29"
+    },
+    {
+        "id": 31,
+        "titulo": "Monitor sin imagen",
+        "descripcion": "El monitor enciende pero no muestra imagen.",
+        "solicitante": "Leandro",
+        "area": "Hardware",
+        "prioridad": "Alta",
+        "estado": "Abierto",
+        "fecha": "2026-11-29"
+    }
+]

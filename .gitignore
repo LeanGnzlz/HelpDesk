@@ -1,0 +1,14 @@
+
+# Archivos temporales de Python
+__pycache__/
+*.py[cod]
+
+# Entornos virtuales
+.venv/
+venv/
+
+# Archivos de configuración sensibles
+.env
+
+# Configuración de editores
+.idea/
